@@ -266,10 +266,16 @@
     }
 
     .hero-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin-top: 34px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+    gap: 12px;
+    }
+    
+    .hero-actions .button {
+        white-space: nowrap;
+        flex-shrink: 0;
     }
 
     .hero-meta {
